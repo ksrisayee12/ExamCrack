@@ -1,0 +1,10 @@
+flask
+flask-cors
+watchdog
+requests
+keyboard
+google-genai
+python-dotenv
+easyocr
+Pillow
+mss
